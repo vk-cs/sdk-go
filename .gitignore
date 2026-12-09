@@ -1,0 +1,6 @@
+.idea/
+.DS_Store
+vendor/
+go.work
+go.work.sum
+coverage.out

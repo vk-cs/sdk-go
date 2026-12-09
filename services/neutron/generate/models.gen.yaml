@@ -1,0 +1,17 @@
+package: generated
+output: generated/models.gen.go
+generate:
+  models: true
+compatibility:
+  # always prefix enum constant names
+  always-prefix-enum-values: true
+output-options:
+  # the read model is not referenced in paths but is needed as the operation Result
+  skip-prune: true
+  nullable-type: true
+  # uuid as string
+  type-mapping:
+    string:
+      formats:
+        uuid:
+          type: string

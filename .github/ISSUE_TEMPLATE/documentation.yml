@@ -1,0 +1,27 @@
+name: Documentation improvement
+description: Report incorrect or unclear documentation or examples.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Documentation location
+      description: Link to the affected page, file, or example, or provide its repository path.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is incorrect or unclear?
+      description: Describe the problem and what you expected to learn or do.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Suggest corrected wording, a missing explanation, or a useful example.
+  - type: textarea
+    id: versions
+    attributes:
+      label: Relevant versions and context
+      description: If version-specific, list the affected SDK modules and versions. Remove secrets, personal data, and confidential information from any examples.

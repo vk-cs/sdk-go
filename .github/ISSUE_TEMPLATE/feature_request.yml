@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest an SDK capability or improvement.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For substantial contributions, discuss your idea here before implementing it. Include only information that can be shared publicly.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Problem and use case
+      description: What are you trying to accomplish, and what currently prevents it? Identify the relevant service or SDK component.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-behavior
+    attributes:
+      label: Desired behavior
+      description: Describe the capability you need. Include an example of the proposed API or usage if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and workarounds
+      description: What have you tried or considered, and why is it insufficient?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Relevant SDK module versions, API documentation, related issues, or compatibility concerns. Omit unrelated dependencies and confidential information.
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and pull requests for similar proposals.
+          required: true

@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a reproducible problem with the SDK.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before submitting. Remove tokens, credentials, authorization headers, personal data, and confidential information from all examples and logs.
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem
+      description: Describe the problem and identify the affected service, resource, or SDK operation.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include sanitized errors and explain whether the problem is consistent or intermittent.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and minimal reproduction
+      description: Provide the smallest code example and steps needed to reproduce the problem. Replace credentials and resource identifiers with placeholders.
+    validations:
+      required: true
+  - type: input
+    id: sdk-version
+    attributes:
+      label: SDK version
+      description: Which SDK version are you using?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and environment
+      description: OS version and architecture; container runtime or image if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: regression
+    attributes:
+      label: Version checks and regression
+      description: If known, give the last working version and the first affected version. If you checked the latest relevant SDK modules, report the result; otherwise say that this was not checked.
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Additional diagnostics
+      description: Optional sanitized logs, API trace_id if safe to share, workarounds, or related issues. Do not attach unredacted HTTP dumps.
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and pull requests for this problem.
+          required: true
