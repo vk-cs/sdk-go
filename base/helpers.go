@@ -34,6 +34,9 @@ func RandomIdempotencyKey() string {
 
 func UserAgent(useragent, service string) string {
 	var parts []string
+	if useragent != "" {
+		parts = append(parts, useragent)
+	}
 	for _, module := range ImportedModules() {
 		name, _, _ := strings.Cut(module, "/")
 		if name == "base" || name == "cloudapi" || name == service {
@@ -41,9 +44,6 @@ func UserAgent(useragent, service string) string {
 		}
 	}
 	parts = append(parts, fmt.Sprintf("(%s; %s/%s)", runtime.Version(), runtime.GOOS, runtime.GOARCH))
-	if useragent != "" {
-		parts = append(parts, useragent)
-	}
 
 	return strings.Join(parts, " ")
 }

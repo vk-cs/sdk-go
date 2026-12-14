@@ -148,13 +148,15 @@ func TestRandomIdempotencyKey(t *testing.T) {
 func TestUserAgent(t *testing.T) {
 	t.Parallel()
 
-	want := fmt.Sprintf("(%s; %s/%s) my-app/1.0", runtime.Version(), runtime.GOOS, runtime.GOARCH)
-	if got := base.UserAgent("my-app/1.0", "neutron"); !strings.HasSuffix(got, want) {
-		t.Errorf("UserAgent() = %q, want suffix %q", got, want)
+	platform := fmt.Sprintf("(%s; %s/%s)", runtime.Version(), runtime.GOOS, runtime.GOARCH)
+
+	got := base.UserAgent("my-app/1.0", "neutron")
+	if !strings.HasPrefix(got, "my-app/1.0 ") || !strings.HasSuffix(got, platform) {
+		t.Errorf("UserAgent() = %q, want prefix %q and suffix %q", got, "my-app/1.0 ", platform)
 	}
 
-	platform := fmt.Sprintf("(%s; %s/%s)", runtime.Version(), runtime.GOOS, runtime.GOARCH)
-	if got := base.UserAgent("", "neutron"); !strings.HasSuffix(got, platform) {
+	got = base.UserAgent("", "neutron")
+	if strings.HasPrefix(got, " ") || !strings.HasSuffix(got, platform) {
 		t.Errorf("UserAgent() = %q, want suffix %q without application", got, platform)
 	}
 }

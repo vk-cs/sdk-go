@@ -10,7 +10,7 @@ Each component remains subject to its own license.
 | github.com/hashicorp/go-cleanhttp        | v0.5.2   | [MPL-2.0](https://github.com/hashicorp/go-cleanhttp/blob/v0.5.2/LICENSE)        | https://github.com/hashicorp/go-cleanhttp     |
 | github.com/maypok86/otter/v2             | v2.4.0   | [Apache-2.0](https://github.com/maypok86/otter/blob/v2.4.0/LICENSE)             | https://github.com/maypok86/otter             |
 | github.com/oapi-codegen/nullable         | v1.2.0   | [Apache-2.0](https://github.com/oapi-codegen/nullable/blob/v1.2.0/LICENSE)      | https://github.com/oapi-codegen/nullable      |
-| github.com/oapi-codegen/runtime          | v1.9.1   | [Apache-2.0](https://github.com/oapi-codegen/runtime/blob/v1.9.1/LICENSE)       | https://github.com/oapi-codegen/runtime       |
+| github.com/oapi-codegen/runtime          | v1.10.0  | [Apache-2.0](https://github.com/oapi-codegen/runtime/blob/v1.10.0/LICENSE)      | https://github.com/oapi-codegen/runtime       |
 | github.com/apapsch/go-jsonmerge/v2       | v2.0.0   | [MIT](https://github.com/apapsch/go-jsonmerge/blob/v2.0.0/LICENSE)              | https://github.com/apapsch/go-jsonmerge       |
 | github.com/google/uuid                   | v1.6.0   | [BSD-3-Clause](https://github.com/google/uuid/blob/v1.6.0/LICENSE)              | https://github.com/google/uuid                |
 | github.com/oapi-codegen/oapi-codegen/v2  | v2.9.0   | [Apache-2.0](https://github.com/oapi-codegen/oapi-codegen/blob/v2.9.0/LICENSE)  | https://github.com/oapi-codegen/oapi-codegen  |
